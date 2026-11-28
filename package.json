@@ -1,0 +1,55 @@
+{
+  "name": "morz-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing a Morz vault (folder of Markdown notes) to AI clients.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "morz-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "bundle": "node scripts/build-bundle.mjs",
+    "smoke": "node smoke.mjs",
+    "test": "npm run check && npm run build && npm run smoke",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  },
+  "license": "MIT",
+  "author": "Cuman",
+  "homepage": "https://morz.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cumany/morz-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cumany/morz-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "morz",
+    "markdown",
+    "notes",
+    "model-context-protocol",
+    "obsidian"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
