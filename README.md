@@ -118,6 +118,7 @@ fence, the stale-write guard and editor-compatible trash. See [CONTRIBUTING.md](
 - Morz: https://morz.app
 - Web app: https://app.morz.app
 - Docs: https://morz.app/docs
+- Agent Skills for Morz: https://github.com/cumany/morz-skills
 - Issues: https://github.com/cumany/morz-mcp/issues
 
 ## License
