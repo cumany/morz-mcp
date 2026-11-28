@@ -12,8 +12,8 @@ folder of Markdown notes (a Morz vault) to AI clients over stdio.
 
 ### Single-file bundle (no npm)
 
-Download `morz-mcp.mjs` from [Releases](https://github.com/cumany/morz-mcp/releases), or
-build it from source:
+Download `morz-mcp.mjs` from [Releases](https://github.com/cumany/morz-mcp/releases) once a
+release is published, or build it from source:
 
 ```bash
 npm ci
